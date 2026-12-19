@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and local configuration
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Runtime data and generated model/index files
+data/*
+!data/.gitkeep
+*.faiss
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
