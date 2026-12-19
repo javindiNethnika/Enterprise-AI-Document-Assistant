@@ -1,0 +1,18 @@
+[
+  "tests/test_api.py::test_ask_without_documents_returns_conflict",
+  "tests/test_api.py::test_upload_ask_documents_health_and_delete",
+  "tests/test_api.py::test_upload_enforces_configured_size_limit",
+  "tests/test_api.py::test_upload_rejects_unsupported_and_corrupt_files",
+  "tests/test_chunking.py::test_chunk_pages_keeps_source_and_page_for_each_chunk",
+  "tests/test_chunking.py::test_chunk_text_rejects_invalid_window_settings[0-0]",
+  "tests/test_chunking.py::test_chunk_text_rejects_invalid_window_settings[4--1]",
+  "tests/test_chunking.py::test_chunk_text_rejects_invalid_window_settings[4-4]",
+  "tests/test_chunking.py::test_chunk_text_rejects_invalid_window_settings[4-5]",
+  "tests/test_chunking.py::test_chunk_text_returns_empty_list_for_whitespace",
+  "tests/test_chunking.py::test_chunk_text_uses_character_windows_with_overlap",
+  "tests/test_chunking.py::test_extract_docx_tracks_standalone_page_breaks",
+  "tests/test_chunking.py::test_extract_pages_rejects_textless_pdf",
+  "tests/test_vector_store.py::test_delete_document_rebuilds_and_persists_index",
+  "tests/test_vector_store.py::test_empty_store_search_and_delete_are_safe",
+  "tests/test_vector_store.py::test_search_returns_nearest_chunks_and_persists"
+]
