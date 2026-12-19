@@ -8,5 +8,6 @@ python-docx
 sentence-transformers
 transformers
 faiss-cpu
+numpy
 pytest
 httpx
